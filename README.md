@@ -1,3 +1,16 @@
+> [!IMPORTANT]
+> **本仓库已迁移至统一技能库（Archived）**
+>
+> Coach K 技能已并入 SkillNode 官方统一开源技能库 **[skill-node/skills](https://github.com/skill-node/skills)**（路径：`skills/coach-k`），后续更新与维护将在新仓库进行。
+>
+> 请使用以下命令远程安装：
+> ```bash
+> npx skills add skill-node/skills --skill coach-k
+> ```
+> 查看全部开源技能：[https://github.com/skill-node/skills](https://github.com/skill-node/skills)
+
+---
+
 # Coach K — 教练对话 Agent Skill
 
 在 Claude Code / Codex / WorkBuddy 里直接使用的专业教练对话技能。
