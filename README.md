@@ -1,13 +1,9 @@
-> [!IMPORTANT]
-> **本仓库已迁移至统一技能库（Archived）**
+> [!NOTE]
+> **本仓库已归档，不再维护与推荐（Archived）**
 >
-> Coach K 技能已并入 SkillNode 官方统一开源技能库 **[skill-node/skills](https://github.com/skill-node/skills)**（路径：`skills/coach-k`），后续更新与维护将在新仓库进行。
+> 经实践评估，专业教练对话更适合以独立的 **Agent / 专家形态** 提供完整体验，而非轻量化单 Skill 形态。本仓库仅作为历史记录只读保留，不再推荐安装或继续更新。
 >
-> 请使用以下命令远程安装：
-> ```bash
-> npx skills add skill-node/skills --skill coach-k
-> ```
-> 查看全部开源技能：[https://github.com/skill-node/skills](https://github.com/skill-node/skills)
+> 欢迎访问 SkillNode 统一开源技能库查看其他仍在积极维护的职场与个人成长 Skills：[https://github.com/skill-node/skills](https://github.com/skill-node/skills)
 
 ---
 
